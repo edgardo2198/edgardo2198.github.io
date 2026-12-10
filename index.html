@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edgardo Pérez · Portafolio</title>
+<meta name="claude:search" content="Portafolio personal de un creador de contenido y gestor de redes sociales en Panamá. Muestra trabajos para cuentas de moda y fútbol, reels, campañas y métricas de alcance con enlaces a Instagram y YouTube. Diseño oscuro con tarjetas de vidrio translúcido (glassmorfismo) y brillos de color.">
+<meta name="description" content="Edgardo Pérez — creador de contenido y gestor de redes sociales en Panamá. Kenneth Cole Latino, Manchester City Argentina, campañas y reels.">
+<meta property="og:title" content="Edgardo Pérez · Redes sociales y contenido">
+<meta property="og:description" content="Gestión de redes, reels, campañas y contenido. Mira mi trabajo.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="theme-color" content="#0a0b16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: joven, seguro, cercano — en minúsculas como un perfil de redes
+   IDEA: el portafolio se comporta como un feed: tarjetas de vidrio flotando sobre luces de neón de una tienda de noche
+   PICTURE: tu foto de cuerpo entero dentro de un marco de vidrio con burbujas de métricas flotando
+   COLOUR and TYPE: noche #0a0b16, magenta #ff3d8b, cian #4fd1ff; Syne para títulos, DM Sans para texto
+   LAYOUT: una página con anclas, secciones en bandas, tarjetas en grillas que se apilan en el móvil */
+:root{--bg:#0a0b16;--ink:#f3f1fa;--mute:#a9a6c2;--mag:#ff3d8b;--cy:#4fd1ff;--glass:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--r:24px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:22px}p{margin:0}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px);max-width:1240px;margin:0 auto;position:relative}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.14)}.btn:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.btn.hot{background:linear-gradient(135deg,var(--mag),#ff7a59);border-color:transparent;color:#fff}
+.ig{width:18px;height:18px;flex:none}.lead{color:var(--mute);font-size:17px;max-width:62ch}
+.tag{display:inline-block;font-size:13px;color:var(--cy);font-weight:700;margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+<symbol id="yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#0a0b16"/></symbol>
+<symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</defs></svg>
+
+<!-- fondo de luces -->
+<style>
+.lights{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.lights i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.lights i:nth-child(1){width:46vw;height:46vw;background:var(--mag);top:-12vw;left:-10vw}
+.lights i:nth-child(2){width:40vw;height:40vw;background:var(--cy);top:30vh;right:-14vw;animation-delay:-8s;opacity:.35}
+.lights i:nth-child(3){width:34vw;height:34vw;background:#6c3bff;bottom:-12vw;left:30vw;animation-delay:-14s;opacity:.4}
+@keyframes drift{to{transform:translate(6vw,8vh) scale(1.1)}}
+</style>
+<div class="lights"><i></i><i></i><i></i></div>
+
+<!-- cabecera -->
+<style>
+header{position:sticky;top:12px;z-index:20;margin:12px max(3vw,10px) 0;display:flex;align-items:center;gap:16px;padding:10px 12px 10px 22px;border-radius:999px}
+.logo{font:800 22px Syne,sans-serif;text-decoration:none}.logo b{color:var(--mag)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;font-size:14px;color:var(--mute);padding:8px 12px;border-radius:999px}nav a:hover{color:var(--ink);background:rgba(255,255,255,.08)}
+header .btn{min-height:40px;flex:none}
+@media(max-width:700px){header .btn{display:none}}
+</style>
+<header class="glass">
+<a class="logo" href="#inicio">edgardo<b>.</b></a>
+<nav aria-label="Secciones">
+<a href="#trabajos">trabajos</a><a href="#kenneth">kenneth cole</a><a href="#mancity">man city arg</a><a href="#reels">reels</a><a href="#techprint">techprint</a><a href="#campanas">campañas</a><a href="#redes">mis redes</a><a href="#habilidades">habilidades</a><a href="#sobre">sobre mí</a>
+</nav>
+<a class="btn hot" href="#contacto">trabajemos</a>
+</header>
+
+<!-- hero -->
+<style>
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(46px,8vw,92px);line-height:.95}.hero h1 span{background:linear-gradient(90deg,var(--mag),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(18px,2.2vw,22px);margin:18px 0 10px;font-weight:500}
+.ask{margin-top:30px}.ask p{font-weight:700;margin-bottom:12px}.ask div{display:flex;flex-wrap:wrap;gap:10px}
+.frame{position:relative;padding:14px;max-width:440px;justify-self:center;width:100%}
+.frame img{display:block;width:100%;aspect-ratio:3/4.4;object-fit:cover;object-position:center 20%;border-radius:16px}
+.bub{position:absolute;padding:12px 16px;border-radius:18px;font-size:13px;color:var(--mute);animation:float 6s ease-in-out infinite}
+.bub strong{display:block;font:800 24px Syne,sans-serif;color:var(--ink)}
+.b1{top:9%;left:-16%}.b2{bottom:20%;right:-12%;animation-delay:-2s}.b3{bottom:-4%;left:-6%;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.frame{max-width:380px}.b1{left:-4%}.b2{right:-4%}}
+</style>
+<section class="band hero" id="inicio">
+<div>
+<span class="tag">panamá · redes sociales y contenido</span>
+<h1>hola, soy <span>edgardo</span></h1>
+<p class="role">gestor de redes sociales y creador de contenido</p>
+<p class="lead">he manejado campañas, publicaciones y reels para marcas de moda y cuentas de fútbol con miles de seguidores en centroamérica, suramérica y argentina. me muevo entre tendencias, edición en capcut, diseño e inteligencia artificial, y no me da pena ponerme frente a la cámara.</p>
+<div class="ask"><p>¿qué estás buscando?</p><div>
+<a class="btn hot" href="#trabajos">ver mis trabajos</a>
+<a class="btn" href="#reels">ver reels</a>
+<a class="btn" href="#campanas">campañas con marcas</a>
+<a class="btn" href="#contacto">contactarme</a>
+</div></div>
+</div>
+<div class="frame glass">
+<img src="img/hero.jpg" alt="Edgardo Pérez, foto de cuerpo entero en una tienda de ropa">
+<div class="bub glass b1"><strong>81.5 mil</strong>seguidores · kenneth cole pty</div>
+<div class="bub glass b2"><strong>53.4 mil</strong>seguidores · man city arg</div>
+<div class="bub glass b3"><strong>13.4 mil</strong>vistas en 30 días · mi cuenta</div>
+</div>
+</section>
+
+<!-- trabajos: resumen -->
+<style>
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.sum a{padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .2s}
+.sum a:hover{transform:translateY(-4px)}.sum small{color:var(--cy);font-weight:700}.sum span{color:var(--mute);font-size:14px}
+@media(max-width:900px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.sum{grid-template-columns:1fr}}
+</style>
+<section class="band" id="trabajos">
+<span class="tag">mis trabajos</span>
+<h2>marcas y cuentas con las que he trabajado</h2>
+<div class="sum">
+<a class="glass" href="#kenneth"><small>moda · ecommerce</small><h3>Kenneth Cole Latino</h3><span>auxiliar de ecommerce regional</span></a>
+<a class="glass" href="#mancity"><small>fútbol · comunidad</small><h3>Manchester City Argentina</h3><span>noticias, reels y memes</span></a>
+<a class="glass" href="#techprint"><small>emprendimiento</small><h3>TechPrint San Pablo</h3><span>cuenta propia, recuperada y activa</span></a>
+<a class="glass" href="#campanas"><small>campaña publicitaria</small><h3>Cerveza Soberana</h3><span>participación en campaña digital</span></a>
+</div>
+</section>
+
+<!-- bloques de proyecto (estilos compartidos) -->
+<style>
+.proj{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(20px,3vw,40px);align-items:start;margin-top:28px}
+.info{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:16px}
+.info ul{margin:0;padding-left:20px;color:var(--mute)}.info li{margin:4px 0}.info li::marker{color:var(--mag)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.shot{padding:8px;text-decoration:none;display:block;transition:transform .2s}.shot:hover{transform:translateY(-4px)}
+.shot img{width:100%;display:block;border-radius:16px}
+.quote{padding:20px 22px;border-left:3px solid var(--cy);border-radius:16px;font-style:italic}
+.quote cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--mute)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}.stats span{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);font-size:14px}.stats b{font-family:Syne,sans-serif}
+@media(max-width:860px){.proj{grid-template-columns:1fr}}
+</style>
+
+<!-- kenneth cole -->
+<section class="band" id="kenneth">
+<span class="tag">trabajo 01 · moda · ecommerce regional</span>
+<h2>Kenneth Cole Latino</h2>
+<div class="proj">
+<div class="info glass">
+<p class="lead">trabajé como <b>auxiliar de ecommerce a nivel regional</b> para KC Rola · Kenneth Cole Latino, cubriendo centroamérica y suramérica, dentro del proyecto de optimización web y venta digital.</p>
+<ul>
+<li>subí y gestioné campañas de venta en la tienda web con <b>Shopify</b></li>
+<li>gestioné campañas y publicaciones en <b>Instagram y Facebook</b></li>
+<li>administré la página web: portadas, banners, publicaciones y fotos de producto</li>
+</ul>
+<div class="stats"><span><b>81.5 mil</b> seguidores en @kennethcolepty</span><span><b>1,503</b> publicaciones</span></div>
+<blockquote class="quote glass" style="margin:0">“demostrando una gran dedicación, proactividad y compromiso con los objetivos de la empresa”<cite>— carta de recomendación, Moisés Cuevas · Kenneth Cole Latino</cite></blockquote>
+<div class="links">
+<a class="btn" href="https://www.instagram.com/kennethcolepty/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>@kennethcolepty</a>
+<a class="btn" href="https://pa.kennethcolelatino.com" target="_blank" rel="noopener"><svg class="ig"><use href="#web"/></svg>ver la tienda web</a>
+</div>
+</div>
+<div class="shots">
+<a class="shot glass" href="https://www.instagram.com/kennethcolepty/" target="_blank" rel="noopener"><img src="img/kc-perfil.jpg" alt="Perfil de Instagram de Kenneth Cole Panamá" loading="lazy"></a>
+<a class="shot glass" href="https://pa.kennethcolelatino.com" target="_blank" rel="noopener"><img src="img/kc-grid.jpg" alt="Publicaciones de Kenneth Cole Panamá" loading="lazy"></a>
+</div>
+</div>
+</section>
+
+<!-- manchester city argentina -->
+<style>
+.viral{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.vcard{padding:10px;display:flex;flex-direction:column;gap:10px;text-decoration:none}
+.vcard img{width:100%;border-radius:14px;display:block;aspect-ratio:4/6;object-fit:cover;object-position:top}
+.met{display:flex;justify-content:space-between;gap:6px;font-size:13px;color:var(--mute);padding:0 6px 6px}.met b{color:var(--ink);font-size:15px}
+@media(max-width:760px){.viral{grid-template-columns:1fr 1fr}}@media(max-width:480px){.viral{grid-template-columns:1fr}}
+</style>
+<section class="band" id="mancity">
+<span class="tag">trabajo 02 · fútbol · comunidad</span>
+<h2>Manchester City Argentina</h2>
+<div class="proj">
+<div class="info glass">
+<p class="lead">trabajé con <b>@_mancityarg</b>, una página de fans que publica noticias, videos, reels y memes sobre el club. creaba y subía contenido pensado para que la comunidad lo comentara y compartiera.</p>
+<ul><li>noticias y resultados al momento</li><li>memes y contenido de tendencia</li><li>reels y edición de video</li></ul>
+<div class="stats"><span><b>53.4 mil</b> seguidores</span><span><b>963</b> publicaciones</span></div>
+<div class="links"><a class="btn" href="https://www.instagram.com/_mancityarg/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>@_mancityarg</a></div>
+</div>
+<a class="shot glass" href="https://www.instagram.com/_mancityarg/" target="_blank" rel="noopener"><img src="img/mc-perfil.jpg" alt="Perfil de Instagram de Manchester City Argentina" loading="lazy"></a>
+</div>
+<h3 style="margin-top:44px">los más virales</h3>
+<div class="viral">
+<a class="vcard glass" href="https://www.instagram.com/_mancityarg/" target="_blank" rel="noopener"><img src="img/mc-haaland.jpg" alt="Meme de Haaland publicado en Manchester City Argentina" loading="lazy"><div class="met"><span><b>1,084</b> me gusta</span><span><b>569</b> compartidos</span><span><b>78</b> reposts</span></div></a>
+<a class="vcard glass" href="https://www.instagram.com/_mancityarg/" target="_blank" rel="noopener"><img src="img/mc-resultado.jpg" alt="Post del resultado Man Utd 0-1 Man City" loading="lazy"><div class="met"><span><b>572</b> me gusta</span><span><b>42</b> compartidos</span><span><b>23</b> reposts</span></div></a>
+<a class="vcard glass" href="https://www.instagram.com/_mancityarg/" target="_blank" rel="noopener"><img src="img/mc-meme-derby.jpg" alt="Meme del derby publicado en Manchester City Argentina" loading="lazy"><div class="met"><span><b>525</b> me gusta</span><span><b>128</b> compartidos</span><span><b>37</b> reposts</span></div></a>
+</div>
+<h3 style="margin-top:44px">publicaciones</h3>
+<div class="embeds" data-posts="p/DdPHCZBsVMK|post viral,p/Dc6VCJIR4RZ|post,p/DcZDWOkMME-|meme"></div>
+</section>
+
+<!-- embeds compartidos -->
+<style>
+.embeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.emb{padding:10px;display:flex;flex-direction:column;gap:10px}
+.emb .box{border-radius:14px;overflow:hidden;background:linear-gradient(160deg,rgba(255,61,139,.25),rgba(79,209,255,.18));min-height:180px;display:grid;place-items:center;text-align:center}
+.emb iframe{width:100%;height:560px;border:0;display:block;background:#fff}
+.emb .ph{padding:28px;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--mute);font-size:14px}.emb .ph svg{width:44px;height:44px;color:var(--ink)}
+.emb .btn{justify-content:center}
+.yt iframe{width:100%;aspect-ratio:16/9;height:auto}
+</style>
+
+<!-- reels -->
+<section class="band" id="reels">
+<span class="tag">reels</span>
+<h2>reels que he creado</h2>
+<p class="lead" style="margin-top:12px">video vertical con ritmo, texto en pantalla y sonido en tendencia, editado en capcut.</p>
+<div class="embeds" data-posts="reel/DcbjNGeRLEt|reel · man city argentina"></div>
+</section>
+
+<!-- techprint -->
+<section class="band" id="techprint">
+<span class="tag">trabajo 03 · cuenta propia</span>
+<h2>TechPrint San Pablo</h2>
+<div class="proj">
+<div class="info glass">
+<p class="lead">cuenta personal que había perdido y <b>retomé desde cero</b>. aquí hago todo yo: idea, fotos, diseño de los posts, edición de reels y textos.</p>
+<div class="links"><a class="btn" href="https://www.instagram.com/techprint_sanpablo/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>@techprint_sanpablo</a></div>
+</div>
+<div class="embeds" style="margin-top:0" data-posts="reel/Dgvpvcuy9I-|reel,p/DgvtVxtyygx|post"></div>
+</div>
+</section>
+
+<!-- campañas -->
+<section class="band" id="campanas">
+<span class="tag">colaboración comercial · campaña publicitaria</span>
+<h2>Cerveza Soberana Panamá</h2>
+<div class="proj">
+<div class="info glass">
+<p class="lead">participé en una <b>campaña digital de Cerveza Soberana</b>, apareciendo en el contenido para sus redes. cómodo frente a la cámara y listo para más campañas con marcas.</p>
+<div class="links">
+<a class="btn" href="https://www.instagram.com/cervezasoberana/reels/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>@cervezasoberana</a>
+<a class="btn" href="https://www.youtube.com/watch?v=Ms38ms9FcRY" target="_blank" rel="noopener"><svg class="ig"><use href="#yt"/></svg>ver en youtube</a>
+</div>
+</div>
+<div class="embeds" style="margin-top:0" data-posts="reel/C4eOiMDut72|reel de la campaña,yt/Ms38ms9FcRY|video en youtube"></div>
+</div>
+</section>
+
+<!-- mis redes -->
+<style>
+.reach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0}
+.reach div{padding:24px}.reach strong{display:block;font:800 clamp(32px,4vw,44px) Syne,sans-serif;background:linear-gradient(90deg,var(--mag),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}.reach span{color:var(--mute)}
+@media(max-width:700px){.reach{grid-template-columns:1fr}}
+</style>
+<section class="band" id="redes">
+<span class="tag">mis redes personales</span>
+<h2>mi cuenta y mi alcance</h2>
+<div class="reach">
+<div class="glass"><strong>13.4 mil</strong><span>visualizaciones en los últimos 30 días</span></div>
+<div class="glass"><strong>15.2 mil</strong><span>vistas en mi reel más visto</span></div>
+<div class="glass"><strong>1,908</strong><span>seguidores en instagram</span></div>
+</div>
+<div class="proj">
+<div class="shots">
+<a class="shot glass" href="https://www.instagram.com/edgardoperez.98/" target="_blank" rel="noopener"><img src="img/ig-perfil.jpg" alt="Mi perfil de Instagram" loading="lazy"></a>
+<a class="shot glass" href="https://www.instagram.com/edgardoperez.98/" target="_blank" rel="noopener"><img src="img/ig-grid.jpg" alt="Mis publicaciones con sus vistas" loading="lazy"></a>
+</div>
+<div class="info glass">
+<p class="lead">en mi cuenta pruebo formatos y tendencias: moda urbana, outfits, transiciones, fútbol y reels con humor. es mi laboratorio para ver qué funciona antes de aplicarlo a marcas.</p>
+<div class="links"><a class="btn hot" href="https://www.instagram.com/edgardoperez.98/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>@edgardoperez.98</a></div>
+</div>
+</div>
+</section>
+
+<!-- habilidades y proceso -->
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.skills div{padding:24px;display:flex;flex-direction:column;gap:8px}.skills p{color:var(--mute);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px;counter-reset:s}
+.steps div{padding:22px;counter-increment:s}.steps div::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--mag),var(--cy));font:800 17px Syne,sans-serif;margin-bottom:12px}
+.steps p{color:var(--mute);font-size:15px;margin-top:4px}
+@media(max-width:900px){.skills,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.skills,.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="habilidades">
+<span class="tag">lo que sé hacer</span>
+<h2>habilidades</h2>
+<div class="skills">
+<div class="glass"><h3>gestión de redes</h3><p>publicaciones y campañas en instagram y facebook, calendario y comunidad.</p></div>
+<div class="glass"><h3>edición de video</h3><p>reels y tiktoks en capcut: cortes con ritmo, subtítulos, transiciones y sonido.</p></div>
+<div class="glass"><h3>tendencias</h3><p>detecto formatos, audios y memes del momento y los adapto a cada marca.</p></div>
+<div class="glass"><h3>diseño</h3><p>posts, portadas y banners en canva; fotos de producto para web y redes.</p></div>
+<div class="glass"><h3>herramientas de ia</h3><p>ia para ideas, guiones, imágenes y edición más rápida.</p></div>
+<div class="glass"><h3>frente a cámara</h3><p>no me da pena hablar en público; dispuesto a crear contenido y salir en él.</p></div>
+</div>
+<h3 style="margin-top:44px">cómo trabajo</h3>
+<div class="steps">
+<div class="glass"><h3>investigo</h3><p>reviso la marca, su público y lo que está en tendencia.</p></div>
+<div class="glass"><h3>idea y guion</h3><p>propongo el concepto, el gancho y el texto.</p></div>
+<div class="glass"><h3>creo y edito</h3><p>grabo, diseño y edito con capcut, canva e ia.</p></div>
+<div class="glass"><h3>publico y mido</h3><p>subo, respondo a la comunidad y reviso el alcance.</p></div>
+</div>
+</section>
+
+<!-- sobre mí -->
+<style>
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(20px,3vw,40px);align-items:center;margin-top:28px}
+.about .ph{padding:12px}.about img{width:100%;display:block;border-radius:16px}
+.about .info p{color:var(--mute)}
+@media(max-width:760px){.about{grid-template-columns:1fr}.about .ph{max-width:380px}}
+</style>
+<section class="band" id="sobre">
+<span class="tag">sobre mí</span>
+<h2>un poco de mí</h2>
+<div class="about">
+<div class="ph glass"><img src="img/about.jpg" alt="Selfie de Edgardo Pérez" loading="lazy"></div>
+<div class="info glass">
+<p>soy edgardo pérez, de panamá. me gustan la moda, el fútbol, la tecnología y la música, y eso se nota en el contenido que hago.</p>
+<p>empecé en el ecommerce con kenneth cole latino y desde entonces he trabajado en cuentas de miles de seguidores. aprendo rápido, me adapto a cada marca y busco que cada publicación tenga una razón para existir: vender, informar o hacer reír.</p>
+<p>busco un equipo donde pueda gestionar redes, crear contenido y crecer con la marca.</p>
+</div>
+</div>
+</section>
+
+<!-- contacto -->
+<style>
+.cta{text-align:center;padding:clamp(32px,5vw,60px);display:flex;flex-direction:column;align-items:center;gap:18px}
+.cta .links{justify-content:center}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:30px 16px 50px}
+</style>
+<section class="band" id="contacto">
+<div class="cta glass">
+<span class="tag" style="margin:0">trabajemos</span>
+<h2>¿tu marca necesita contenido o alguien que maneje sus redes?</h2>
+<p class="lead">escríbeme por instagram y te respondo rápido.</p>
+<div class="links">
+<a class="btn hot" href="https://www.instagram.com/edgardoperez.98/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>escríbeme por instagram</a>
+<a class="btn" href="#trabajos">ver trabajos otra vez</a>
+</div>
+</div>
+</section>
+<footer>edgardo pérez · panamá · © 2026</footer>
+
+<script>
+{
+const host=location.hostname;
+const canEmbed=!/claude|anthropic|usercontent/.test(host);
+const igIcon='<svg><use href="#ig"/></svg>', ytIcon='<svg><use href="#yt"/></svg>';
+document.querySelectorAll('.embeds').forEach(box=>{
+  box.innerHTML=box.dataset.posts.split(',').map(item=>{
+    const [path,label]=item.split('|');
+    const yt=path.startsWith('yt/'), id=path.split('/')[1];
+    const url=yt?'https://www.youtube.com/watch?v='+id:'https://www.instagram.com/'+path+'/';
+    const src=yt?'https://www.youtube-nocookie.com/embed/'+id:'https://www.instagram.com/'+path+'/embed/';
+    const inner=canEmbed
+      ?`<iframe src="${src}" loading="lazy" title="${label}" allowfullscreen ${yt?'allow="accelerometer; encrypted-media; picture-in-picture"':''}></iframe>`
+      :`<div class="ph">${yt?ytIcon:igIcon}<span>${label}</span><span>la vista previa aparece cuando la página está publicada</span></div>`;
+    return `<div class="emb glass${yt?' yt':''}"><div class="box">${inner}</div><a class="btn" href="${url}" target="_blank" rel="noopener">${yt?'ver en youtube':'ver en instagram'} · ${label}</a></div>`;
+  }).join('');
+});
+}
+</script>
+</body>
+</html>
