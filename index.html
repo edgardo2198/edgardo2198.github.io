@@ -69,7 +69,7 @@ nav.open{display:flex}nav a{font-size:16px;padding:12px 16px}.menu{display:grid;
 <header class="glass">
 <a class="logo" href="#inicio">Edgardo<b>.</b></a>
 <nav id="nav" aria-label="Secciones">
-<a href="#trabajos">Trabajos</a><a href="#kenneth">Kenneth Cole</a><a href="#mancity">Man City Arg</a><a href="#reels">Reels</a><a href="#techprint">TechPrint</a><a href="#campanas">Campañas</a><a href="#redes">Mis redes</a><a href="#habilidades">Habilidades</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a>
+<a href="#trabajos">Trabajos</a><a href="#kenneth">Kenneth Cole</a><a href="#mancity">Man City Arg</a><a href="#reels">Reels</a><a href="#techprint">TechPrint</a><a href="#campanas">Campañas</a><a href="#redes">Mis redes</a><a href="#habilidades">Habilidades</a><a href="#sobre">Sobre mí</a>
 </nav>
 <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">☰</button>
 <a class="btn hot" href="#contacto">Trabajemos</a>
@@ -371,8 +371,8 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:30px 16px 90px
 const nm=document.querySelector('.name');
 const L=[...nm.textContent],stops=[[127,216,255],[154,168,255],[255,106,168]];
 const col=i=>{const t=i/(L.length-1)*2,k=Math.min(1,Math.floor(t)),f=t-k,a=stops[k],b=stops[k+1];return `rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*f)).join(',')})`};
-nm.innerHTML=L.map((c,i)=>`<span aria-hidden="true" style="--c:${col(i)};animation-delay:${.15+i*.07}s">${c}</span>`).join('');
-// palabra que rota
+const fit=()=>{nm.style.fontSize='';const fs=parseFloat(getComputedStyle(nm).fontSize),w=nm.scrollWidth,a=nm.clientWidth;if(w>a)nm.style.fontSize=(fs*a/w*.97)+'px'};nm.innerHTML=L.map((c,i)=>`<span aria-hidden="true" style="--c:${col(i)};animation-delay:${.15+i*.07}s">${c}</span>`).join('');
+fit();document.fonts&&document.fonts.ready.then(fit);addEventListener('resize',fit);// palabra que rota
 const rb=[...document.querySelectorAll('#rot b')];let ri=0;
 setInterval(()=>{rb[ri].classList.remove('on');ri=(ri+1)%rb.length;rb[ri].classList.add('on')},2200);
 // cinta
